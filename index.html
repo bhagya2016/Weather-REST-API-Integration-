@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Forecast App</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Weather Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>
+        <i class="fa-solid fa-cloud-sun"></i>
+        Weather Forecast
+      </h1>
+
+      <p class="subtitle">Search any city to view its current weather.</p>
+
+      <!-- Search Box -->
+
+      <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name" />
+
+        <button onclick="getWeather()">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          Search
+        </button>
+      </div>
+
+      <!-- Loading -->
+
+      <div id="loading" class="loading">Loading weather...</div>
+
+      <!-- Error -->
+
+      <div id="errorMessage" class="error"></div>
+
+      <!-- Weather Card -->
+
+      <div id="weatherCard" class="weather-card">
+        <h2 id="cityName">Hyderabad</h2>
+
+        <p id="dateTime"></p>
+
+        <img id="weatherIcon" src="" alt="Weather Icon" />
+
+        <h1 id="temperature">--°C</h1>
+
+        <h3 id="weatherCondition">Sunny</h3>
+
+        <div class="weather-details">
+          <div class="detail">
+            <i class="fa-solid fa-wind"></i>
+
+            <span id="windSpeed">-- km/h</span>
+          </div>
+
+          <div class="detail">
+            <i class="fa-solid fa-droplet"></i>
+
+            <span id="humidity">--%</span>
+          </div>
+
+          <div class="detail">
+            <i class="fa-solid fa-gauge-high"></i>
+
+            <span id="pressure">-- hPa</span>
+          </div>
+
+          <div class="detail">
+            <i class="fa-solid fa-eye"></i>
+
+            <span id="visibility">-- km</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer -->
+
+      <footer>
+        <p>Built using HTML • CSS • JavaScript • REST API</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
