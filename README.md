@@ -82,11 +82,7 @@ Weather-REST-API-Integration/
 
 ---
 
-## 📷 Project Screenshot
 
-![Weather App Screenshot](weather-app-banner.png)
-
----
 
 ## ▶️ How to Run the Project
 
@@ -154,8 +150,4 @@ HTML, CSS, JavaScript, REST API, JSON, Fetch API, Async/Await, DOM Manipulation,
 - Add temperature unit conversion between Celsius and Fahrenheit
 
 ---
-
-## 👩‍💻 Author
-
-**Bhagya Sree**
 
